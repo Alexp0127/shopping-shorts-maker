@@ -1,0 +1,19 @@
+# 생성물 / 작업 폴더
+*.mp4
+_pv_work/
+project.generated.json
+short*.mp4
+
+# 이미지·음원(원하면 커밋 제외)
+images/
+*.mp3
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
