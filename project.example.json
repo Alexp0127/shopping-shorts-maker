@@ -1,0 +1,30 @@
+{
+  "voice": "ko-KR-SunHiNeural",
+  "rate": "+8%",
+  "font": "Arial",
+  "fontsize": 90,
+  "bgm": "bgm.mp3",
+  "bgm_volume": 0.15,
+  "scenes": [
+    {
+      "image": "images/product_hero.jpg",
+      "text": "이거 3초만 보세요. 올여름 필수템입니다.",
+      "zoom": "in"
+    },
+    {
+      "image": "images/feature_1.jpg",
+      "text": "무게는 단 200그램. 하루 종일 들고 다녀도 안 힘들어요.",
+      "zoom": "out"
+    },
+    {
+      "image": "images/feature_2.jpg",
+      "text": "방수까지 되니까 비 오는 날도 걱정 끝.",
+      "zoom": "in"
+    },
+    {
+      "image": "images/cta.jpg",
+      "text": "지금 딱 하루 특가. 링크는 프로필에 있어요.",
+      "zoom": "out"
+    }
+  ]
+}
